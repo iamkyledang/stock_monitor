@@ -1,12 +1,3 @@
-/*
- * LTNC - HK242
- * file : Main.java
- * SRC template
- * Author: Võ Tiến
- * Link FB : https://www.facebook.com/Shiba.Vo.Tien
- * Link Group : https://www.facebook.com/groups/khmt.ktmt.cse.bku
- * Date: 22.03.2025
- */
 package com.myproject;
 
 import java.io.ByteArrayOutputStream;
